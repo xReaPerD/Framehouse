@@ -201,7 +201,7 @@ framehouse/
 ```
 
 > [!IMPORTANT]
-> **Not in git** (see `.gitignore`): raw media in `inbox/`, everything in `renders/`, and `.mov` / ProRes files. Share these through a drive, or use Git LFS if you want them versioned.
+> **Not in git** (see `.gitignore`): everything in `projects/` (briefs, cuts, assets, renders stay on your machine), plus `.mov` / ProRes files. Share or back up productions through a drive.
 
 ---
 
