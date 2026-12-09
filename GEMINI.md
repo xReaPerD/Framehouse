@@ -40,7 +40,8 @@ How to translate skill wording for Gemini:
   the first render.
 - Each `projects/<slug>/cuts/<cut>/` is a standalone HyperFrames project with its own `AGENTS.md`.
 - Never edit files in a project's `inbox/`; never overwrite anything in `renders/`.
-- Get approval on the visual storyboard before building, and look at snapshot stills before
+- Always create the storyboard (`storyboard.md` + visual board) before building or rendering any
+  video, and get approval on it before building, and look at snapshot stills before
   rendering — exactly as `video-studio/SKILL.md` describes.
 - Never invent product claims, dates, prices, names or quotes.
 - Install missing tools (ffmpeg, npm libs, HyperFrames skills) yourself rather than handing it

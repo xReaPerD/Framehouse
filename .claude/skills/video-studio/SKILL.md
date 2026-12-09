@@ -13,6 +13,17 @@ checked, previewed and rendered on its own.
 `$STUDIO` below means `node <this skill dir>/scripts/studio.mjs` (in this repo:
 `node .claude/skills/video-studio/scripts/studio.mjs`, or `npm run studio --` from the root).
 
+## Golden rule — storyboard before any output
+
+**Never generate the video before a storyboard exists.** For every new cut, and for any revision
+that changes beats, timing, story or look, first write `cuts/<cut>/storyboard.md` *and* draw the
+visual board (`cuts/<cut>/storyboard/`, stage 4). Only then build, snapshot or render anything.
+- This applies even to quick or "just make it" requests. If the requester said to go straight
+  through, still create and share the storyboard, then continue without waiting. Otherwise
+  **wait for their approval** before stage 5.
+- Small fixes that leave the storyboard unchanged (a typo, a colour tweak, a re-render) don't
+  need a new board, but update `storyboard.md` so it matches what was built.
+
 ## Workspace layout
 
 ```
@@ -95,9 +106,9 @@ The brand belongs to the project, not the workspace — every client/product loo
   `references/visual-storyboard.md`. Save it in `cuts/<cut>/storyboard/` and share it as a page.
 - Time beats to the music when there is music (measure the track first). Music can wait until the
   picture is approved if the requester says so.
-- Get a yes on the visual board before building, unless they said to go straight through.
-  Changes are cheap on the board and expensive in the build. Mark it in the brief's Approval
-  checklist.
+- Get a yes on the visual board before building. If they said to go straight through, still
+  make and share the board first (see *Golden rule*), then continue. Changes are cheap on the
+  board and expensive in the build. Mark it in the brief's Approval checklist.
 
 ### 5 · Build  (`status: building`)
 - With the `hyperframes` skill loaded, author `cuts/<cut>/index.html` from the storyboard.
